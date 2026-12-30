@@ -1,0 +1,4 @@
+@font-face{font-family:"Special Elite";src:url(fonts/special-elite-latin-400-normal.woff2)}@font-face{font-family:Caveat;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2)}@font-face{font-family:"Permanent Marker";src:url(fonts/permanent-marker-latin-400-normal.woff2)}@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
+#stage{position:relative;width:2048px;height:1040px;overflow:hidden}#stage>svg{position:absolute;overflow:visible}#stage .top,#stage .wall{pointer-events:none}
+.card{position:absolute;left:0;top:0;transform-origin:0 0;filter:drop-shadow(3px 9px 7px #2a12008c)}.card svg{display:block;position:static;overflow:visible}.prop{transform-origin:50% 50%}
+#fk .goal{translate:-95px 4px}

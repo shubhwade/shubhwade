@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Who is Shubh Wade?</title><meta name="description" content="An investigation board you can take apart: drag the evidence, open the case files, find the hidden ink.">
+<meta property="og:title" content="Who is Shubh Wade?"><meta property="og:description" content="Drag the evidence, open the case files, find the hidden ink."><meta property="og:image" content="https://raw.githubusercontent.com/shubhwade/shubhwade/main/banner.png"><meta name="theme-color" content="#1b2027">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 15L4 28' stroke='%23c22a24' stroke-width='3'/%3E%3Ccircle cx='18' cy='12' r='10' fill='%23d2382f'/%3E%3Ccircle cx='15' cy='9' r='3' fill='%23fff' opacity='.8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="scene.css"><link rel="stylesheet" href="app.css"></head><body>
+<h1 class="sr">Who is Shubh Wade? An investigation board</h1>
+<main id="view" aria-label="Investigation board. Use Tab to move through the evidence and Enter to open a case file."><div id="stage"></div></main>
+<div id="bar"><span id="count" aria-live="polite"></span><button id="torch" aria-pressed="false">UV torch</button><button id="fit">Whole board</button></div>
+<p id="tip">Drag the evidence. Click it to open the file.</p>
+<aside id="file" role="dialog" aria-labelledby="ft" hidden><button id="close" aria-label="Close the case file">×</button><div id="body"></div></aside>
+<div id="closed" role="dialog" aria-labelledby="ct" hidden><div class="sheet"><p class="stamp">CASE CLOSED</p><h2 id="ct">Verdict: strong buy</h2><p>You have been through all 18 pieces of evidence. The subject reads footnotes for the plot, builds the tool when the tool is missing, and will not be available during a match.</p><p class="links"><a href="https://www.linkedin.com/in/shubh-wade-79b4322ba">Question the subject</a><a href="https://github.com/shubhwade">Back to GitHub</a></p><button id="again">Keep looking around</button></div></div>
+<noscript>This board needs JavaScript. The written version is at github.com/shubhwade.</noscript>
+<script type="module" src="app.js"></script></body></html>

@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- BANNER: replace banner.png in this repository with your own design (same file name, 2048 x 768 px). Nothing here needs to change. -->
-<img src="https://raw.githubusercontent.com/shubhwade/shubhwade/main/banner.png" width="100%" alt="banner" />
+<!-- BANNER: banner.webp is the animated board. It links to the interactive version in board/, which GitHub Pages serves. The words live in board/case.js. -->
+<a href="https://shubhwade.github.io/shubhwade/board/"><img src="https://raw.githubusercontent.com/shubhwade/shubhwade/main/banner.webp" width="100%" alt="Animated investigation board titled Who is Shubh Wade?, with evidence for football, anime, thrillers, sitcoms, burgers and finance projects joined by red string. Click to open the interactive board." /></a>
 
 <br/>
 
