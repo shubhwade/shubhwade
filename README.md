@@ -170,9 +170,9 @@ My personal site, with animated finance charts and full support for visitors who
 
 <div align="center">
 
-<img src="footballer.svg" width="690" alt="A footballer juggles a ball, spins, dribbles, turns, shoots and scores" />
+<img src="footballer.svg" width="690" alt="A footballer juggles a ball, spins, dribbles and scores with a bicycle kick" />
 <br/>
-<sub><i>juggle · spin · dribble · turn · shoot · repeat</i></sub>
+<sub><i>juggle · spin · dribble · bicycle kick · repeat</i></sub>
 
 <br/><br/>
 
