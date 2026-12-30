@@ -8,7 +8,7 @@
 # Shubh Wade
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=8B9EC7&center=true&vCenter=true&width=520&lines=Finance+%26+Open-Source+Builder;Maintainer+%40+Isoline+%C2%B7+21%2C500%2B+PyPI+Downloads;Joint+Technical+Secretary+%40+Student+Council+TCET;TCET+Information+Technology+%2728)](https://github.com/shubhwade)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=8B9EC7&center=true&vCenter=true&width=520&lines=My+love+language+is+free+cash+flow;Long+on+Python%2C+short+on+sleep;I+read+balance+sheets+for+the+plot;Debugging+your+DCF%2C+one+commit+at+a+time;Compounding+commits+daily%2C+zero+expense+ratio;Fully+hedged+against+merge+conflicts)](https://github.com/shubhwade)
 
 <br/>
 
@@ -38,7 +38,6 @@ currently: building finance tools in public, and showing the maths behind every 
 - Shipped **[Papertide](https://papertidee.vercel.app)** ([repo](https://github.com/shubhwade/papertide)), a practice account for the Indian stock market with ₹1,00,000 of virtual money, 30 lessons and eight working labs. It was called LearnVestX until version 2
 - Shipped **[Cairnway](https://cairnway.vercel.app)** ([repo](https://github.com/shubhwade/cairnway)), a study-abroad planner for Indian students that covers 13 countries and says where every figure comes from
 - Shipped **[Fulcrum](https://fulccrum.vercel.app)** ([repo](https://github.com/shubhwade/fulcrum)), a calculator that shows what you actually net from a startup exit after debt, preferences and tax
-- Six projects listed on **[Benchtop Labs](https://benchtoplabs.vercel.app)**, an open verification registry for independent developer tools
 - Built and deployed **[zephyr-tech.in](https://www.zephyr-tech.in)** for ZEPHYR '26, the TCET techfest, which served 20,000+ daily visitors
 
 <br/>
@@ -137,57 +136,6 @@ git clone https://github.com/shubhwade/cairnway.git && cd cairnway && npm ci && 
 
 <br/>
 
-### [YieldLens](https://yieldtest-eight.vercel.app) · [repo](https://github.com/shubhwade/yieldtest)
-
-*Bond analytics for investors who don't have a Bloomberg terminal.*
-
-Fixed-income workbench that brings pricing, risk, strategy tests and credit research into one place, with market data from FRED.
-
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
-[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](https://github.com/shubhwade/yieldtest/blob/HEAD/LICENSE)
-
-- Yield to maturity and yield to worst, duration, convexity, DV01, and option-adjusted spread from a binomial tree
-- Stress scenarios including the 2008 credit crisis, the 2013 taper tantrum and the 2020 liquidity crisis
-- Backtests ladder and other bond strategies on simulated price histories
-- Live yield curves and economic series, plus AI-assisted credit memos
-
-<br/>
-
-### [IndiaFin Intelligence](https://indiafin-intelligence.streamlit.app) · [repo](https://github.com/shubhwade/indiafin-intelligence)
-
-*Mutual funds, fixed income and RBI policy, on one dashboard.*
-
-Streamlit dashboard for Indian markets that puts fund returns, indicative bond yields and rate decisions side by side.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io)
-[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)](https://plotly.com)
-
-- NAV explorer on AMFI's daily file, and a category performance heatmap
-- SIP simulator with its own XIRR calculation
-- Post-tax comparison of fixed deposits against debt funds, and a duration risk simulator
-- RBI repo rate timeline from 2019 to 2024, set against the Nifty 50 and the real interest rate
-
-<br/>
-
-### [Economic Verdict](https://economic-verdict-2tsd8beh2g8tnx8skhqhy3.streamlit.app) · [repo](https://github.com/shubhwade/economic-verdict)
-
-*Does the mood around a stock move its price?*
-
-Streamlit app that sets sentiment beside stock performance and scores live headlines for any ticker or company.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io)
-[![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-
-- Upload a price and sentiment file to see trends, categories and the correlation with a fitted line
-- Live news tab pulls the latest headlines for a search and scores each one with TextBlob
-- Comes with Power BI and Tableau versions of the dashboard
-
-<br/>
-
 ### [ZEPHYR '26](https://www.zephyr-tech.in) · [repo](https://github.com/shubhwade/zephyrweb)
 
 *Three days, 61 events, one website.*
@@ -222,9 +170,9 @@ My personal site, with animated finance charts and full support for visitors who
 
 <div align="center">
 
-<img src="juggler.svg" width="260" alt="A man juggling a football with his feet, knees and head" />
+<img src="footballer.svg" width="690" alt="A footballer juggles a ball, spins, dribbles, turns, shoots and scores" />
 <br/>
-<sub><i>keeping it up · feet, knees, head, repeat</i></sub>
+<sub><i>juggle · spin · dribble · turn · shoot · repeat</i></sub>
 
 <br/><br/>
 
@@ -239,6 +187,24 @@ My personal site, with animated finance charts and full support for visitors who
 - **Joint Technical Secretary · Student Council, TCET.** Managed coordination and all financial documentation for ZEPHYR '26, and built and deployed the festival website
 - **MumbaiHacks 2025.** Qualified for Round 2 offline of India's largest agentic AI hackathon (FinTech track)
 - **CGPA 9.0 / 10** · B.E. Information Technology, Mumbai University
+
+<br/>
+
+## internships
+
+<br/>
+
+**Project Intern, Indian Fixed Income · Baroda BNP Paribas Mutual Fund** &nbsp;`Dec 2026 - Jan 2027`
+
+Selected by the CIO (Fixed Income) for an 8-week research project on Indian fixed income markets. The final report will be presented to the full fixed income team. Mumbai, remote.
+
+**Finance Intern · Kimatsu India Pvt. Ltd** &nbsp;`Sep 2026 - Nov 2026`
+
+Maintained financial records and prepared reports for the Finance & Accounts team over three months. Assisted with compliance tasks under the reporting manager. Mumbai, remote.
+
+**Finance Intern · Springer Capital Investments LLC** &nbsp;`Jun 2026 - Aug 2026`
+
+Organised and maintained financial and investment data, and prepared reports for decision support over three months. Helped with reconciliations, error checks and the review of discrepancies. Documented finance workflows and reporting processes, with regular progress updates in team meetings. USA, remote.
 
 <br/>
 
