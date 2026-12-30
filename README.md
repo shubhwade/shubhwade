@@ -218,24 +218,13 @@ My personal site, with animated finance charts and full support for visitors who
 
 <br/>
 
-### [MOM: My Overspending Monitor](https://github.com/shubhwade/Mom-My-Overspending-Monitor)
-
-*A budget that notices when prices go up.*
-
-An early FastAPI prototype of a budgeting assistant that adjusts category budgets for inflation. It runs on sample data.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-
-<br/>
-
 ## activity
 
 <div align="center">
 
-<img src="koi/koi.gif" width="260" alt="Shubh's daily koi" />
+<img src="juggler.svg" width="260" alt="A man juggling a football with his feet, knees and head" />
 <br/>
-<sub><i>daily koi · colors reflect languages · size reflects contributions · swimming reflects yesterday's commits</i></sub>
+<sub><i>keeping it up · feet, knees, head, repeat</i></sub>
 
 <br/><br/>
 
